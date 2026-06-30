@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Facts</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">💡</div>
+        <div>
+          <p class="eyebrow">Daily Facts</p>
+          <h1>New fun fact every click</h1>
+        </div>
+      </div>
+      <button class="mode-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="toggle-icon">🌙</span>
+      </button>
+    </header>
+
+    <main class="hero">
+      <section class="card card-fact" id="factCard">
+        <div class="card-header">
+          <p class="small-title">Fun Fact</p>
+          <div class="pulse-ring"></div>
+        </div>
+        <p class="fact-text" id="factText">Click the button to reveal a fresh random fact.</p>
+        <div class="controls">
+          <button class="btn btn-primary" id="newFactBtn">Show another fact</button>
+        </div>
+      </section>
+
+      <section class="card card-summary">
+        <h2>Why Daily Facts?</h2>
+        <p>Perfect for a quick dose of wonder, trivia, and curiosity. Reload facts through smooth animations and use dark mode for a sleek nighttime reading experience.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
